@@ -5,7 +5,7 @@ Domain: Advanced Indian Supply Chain, WMS Optimization, Statutory Compliance
 """
 from decimal import Decimal
 from typing import Dict, List, Any, Optional, Tuple, Set
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 import math
 MODULE_SPEC_VERSION = "2.4.0-enterprise"
 MODULE_CODE = "ENT_0030"
@@ -279,7 +279,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -300,7 +300,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -321,7 +321,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -342,7 +342,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -363,7 +363,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -384,7 +384,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -405,7 +405,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -426,7 +426,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -447,7 +447,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -468,7 +468,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -489,7 +489,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -510,7 +510,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -531,7 +531,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -552,7 +552,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -573,7 +573,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -594,7 +594,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -615,7 +615,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -636,7 +636,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -657,7 +657,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -678,7 +678,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -699,7 +699,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -720,7 +720,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -741,7 +741,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -762,7 +762,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -783,7 +783,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -804,7 +804,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -825,7 +825,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -846,7 +846,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -867,7 +867,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -888,7 +888,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -909,7 +909,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -930,7 +930,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -951,7 +951,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -972,7 +972,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -993,7 +993,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1014,7 +1014,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1035,7 +1035,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1056,7 +1056,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1077,7 +1077,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1098,7 +1098,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1119,7 +1119,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1140,7 +1140,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1161,7 +1161,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1182,7 +1182,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1203,7 +1203,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1224,7 +1224,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1245,7 +1245,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1266,7 +1266,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1287,7 +1287,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1308,7 +1308,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1329,7 +1329,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1350,7 +1350,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1371,7 +1371,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1392,7 +1392,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1413,7 +1413,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1434,7 +1434,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1455,7 +1455,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1476,7 +1476,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1497,7 +1497,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1518,7 +1518,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1539,7 +1539,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1560,7 +1560,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1581,7 +1581,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1602,7 +1602,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1623,7 +1623,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1644,7 +1644,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1665,7 +1665,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1686,7 +1686,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1707,7 +1707,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1728,7 +1728,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1749,7 +1749,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1770,7 +1770,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1791,7 +1791,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1812,7 +1812,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1833,7 +1833,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1854,7 +1854,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1875,7 +1875,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1896,7 +1896,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1917,7 +1917,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1938,7 +1938,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1959,7 +1959,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -1980,7 +1980,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -2001,7 +2001,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -2022,7 +2022,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
@@ -2043,7 +2043,7 @@ class EnterpriseAccountingHandler30:
             "factor": normalized_factor,
             "computed_score": computed_score,
             "is_compliant": is_compliant,
-            "evaluated_at": datetime.utcnow().isoformat(),
+            "evaluated_at": datetime.now(timezone.utc).isoformat(),
         }
         self.audit_log.append(payload)
         return payload
